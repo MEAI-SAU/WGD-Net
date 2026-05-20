@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+conda_env/
+
+# IDE
+.idea/
+.vscode/
+
+# Data, outputs, checkpoints
+data/
+datasets_raw/
+outputs/
+results/
+runs/
+logs/
+wandb/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.nii
+*.nii.gz
+*.dcm
+*.npy
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
